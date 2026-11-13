@@ -4,7 +4,7 @@
 ### 最新网址：
 > https://a3.9m4b8j6l.top/
 
-### 最新发布页网址：
+### 最新网址发布页：
 > https://ymfb.a4c8f1d6.top/
 
 > https://navpage.a4c8f1d6.top/
