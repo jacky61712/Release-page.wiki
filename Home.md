@@ -1,10 +1,13 @@
 ## 海外永久域名
 > **ymz.app**
 
+### 最新网址：
+> https://a3.9m4b8j6l.top/
+
 ### 最新发布页网址：
-> ymfb.a4c8f1d6.top
+> https://ymfb.a4c8f1d6.top/
 
-> navpage.a4c8f1d6.top
+> https://navpage.a4c8f1d6.top/
 
 
-更新日期: 05/18/2026
+更新日期: 11/13/2026
